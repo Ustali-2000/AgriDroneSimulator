@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eq-001",
+    "name": "AgroDrone T40",
+    "category": "опрыскивание",
+    "payload_kg": 40,
+    "cost_per_ha": 450,
+    "supported_crops": ["пшеница", "кукуруза"],
+    "tags": ["опрыскивание", "автопилот", "тяжёлый"]
+  },
+  {
+    "id": "eq-002",
+    "name": "ScoutAgro Mini",
+    "category": "мониторинг",
+    "payload_kg": 2,
+    "cost_per_ha": 180,
+    "supported_crops": ["пшеница", "подсолнечник", "соя"],
+    "tags": ["мониторинг", "камера", "лёгкий"]
+  },
+  {
+    "id": "eq-003",
+    "name": "FieldSprayer X2",
+    "category": "опрыскивание",
+    "payload_kg": 20,
+    "cost_per_ha": 320,
+    "supported_crops": ["подсолнечник", "ячмень"],
+    "tags": ["опрыскивание", "средний"]
+  },
+  {
+    "id": "eq-004",
+    "name": "SeedDrop V3",
+    "category": "посев",
+    "payload_kg": 30,
+    "cost_per_ha": 500,
+    "supported_crops": ["рапс", "травы"],
+    "tags": ["посев", "разбрасыватель"]
+  }
+]

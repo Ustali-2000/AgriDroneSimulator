@@ -1,0 +1,38 @@
+[
+  {
+    "id": "sim-001",
+    "equipment_id": "eq-001",
+    "flight_time_min": 18,
+    "wind_limit_ms": 12.0,
+    "coverage_ha_per_hour": 21.0,
+    "battery_drain_pct": 88,
+    "timestamp": "2026-11-20T10:00:00"
+  },
+  {
+    "id": "sim-002",
+    "equipment_id": "eq-002",
+    "flight_time_min": 42,
+    "wind_limit_ms": 6.5,
+    "coverage_ha_per_hour": 35.0,
+    "battery_drain_pct": 54,
+    "timestamp": "2026-11-20T11:30:00"
+  },
+  {
+    "id": "sim-003",
+    "equipment_id": "eq-003",
+    "flight_time_min": 25,
+    "wind_limit_ms": 10.0,
+    "coverage_ha_per_hour": 14.5,
+    "battery_drain_pct": 65,
+    "timestamp": "2026-11-21T09:15:00"
+  },
+  {
+    "id": "sim-004",
+    "equipment_id": "eq-004",
+    "flight_time_min": 20,
+    "wind_limit_ms": 9.0,
+    "coverage_ha_per_hour": 16.0,
+    "battery_drain_pct": 91,
+    "timestamp": "2026-11-21T14:00:00"
+  }
+]
